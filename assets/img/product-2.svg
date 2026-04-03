@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Zapato deportivo Street Zoom Nova">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf7f1"/>
+      <stop offset="100%" stop-color="#e7ddd0"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e6d0bb"/>
+      <stop offset="100%" stop-color="#fffdf9"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" rx="34" fill="url(#bg)"/>
+  <ellipse cx="470" cy="430" rx="285" ry="36" fill="#b8aea2" opacity=".28"/>
+  <path d="M146 360 C196 307 250 255 328 220 C402 187 501 180 596 204 C661 221 731 258 797 319 C818 338 823 360 807 371 C780 390 720 410 629 421 C551 430 444 434 289 434 L174 434 C132 434 112 401 146 360 Z" fill="url(#upper)"/>
+  <path d="M246 350 C297 283 366 243 445 226 C502 214 565 217 631 244 C664 258 699 277 742 312 L713 328 C663 304 626 289 575 281 C498 268 411 277 340 303 C311 314 285 330 257 351 Z" fill="#fff" opacity=".32"/>
+  <path d="M505 240 C566 300 657 321 760 303" stroke="#dbc0ab" stroke-width="22" stroke-linecap="round" opacity=".92"/>
+  <path d="M318 275 L483 275" stroke="#efe0d2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M338 297 L503 297" stroke="#efe0d2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M357 320 L518 320" stroke="#efe0d2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M378 342 L534 342" stroke="#efe0d2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M191 392 C277 384 372 382 533 382 C677 382 770 386 815 392 C816 414 790 433 731 445 C670 457 581 463 460 463 C333 463 242 456 186 444 C154 437 137 425 134 408 C132 400 153 395 191 392 Z" fill="#fff"/>
+  <path d="M216 404 C299 397 388 395 527 395 C653 395 739 398 783 403" stroke="#d8cec2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M209 426 C263 416 350 411 476 411 C608 411 705 417 758 428" stroke="#d0c5b8" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  <rect x="210" y="430" width="28" height="18" rx="9" fill="#171513"/>
+  <rect x="264" y="438" width="28" height="14" rx="7" fill="#171513"/>
+  <rect x="321" y="444" width="30" height="12" rx="6" fill="#171513"/>
+  <rect x="658" y="442" width="34" height="12" rx="6" fill="#171513"/>
+  <rect x="714" y="435" width="34" height="15" rx="7" fill="#171513"/>
+  <circle cx="278" cy="430" r="42" fill="#171513"/>
+  <circle cx="683" cy="430" r="42" fill="#171513"/>
+  <text x="58" y="86" fill="#171513" font-size="34" font-family="Barlow, Arial, sans-serif" font-weight="700">Street Zoom Nova</text>
+</svg>
